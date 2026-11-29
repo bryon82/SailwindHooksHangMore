@@ -1,0 +1,31 @@
+﻿using HarmonyLib;
+
+namespace HooksHangMore
+{
+    internal class AttachableHatchetPatches
+    {
+        [HarmonyPatch(typeof(ShipItemAxe))]
+        private class ShipItemAxePatches
+        {
+            [HarmonyPrefix]
+            [HarmonyPatch("AllowOnItemClick")]
+            public static bool AllowOnItemClick(ShipItemAxe __instance, GoPointerButton lookedAtButton, ref bool __result)
+            {
+                if (!__instance.sold)
+                {
+                    return true;
+                }
+
+                if (__instance.GetComponent<AttachableItem>() != null &&
+                    lookedAtButton.GetComponent<AttachableItemHolder>() != null &&
+                    !lookedAtButton.GetComponent<AttachableItemHolder>().IsOccupied)
+                {
+                    __result = true;
+                    return false;
+                }
+
+                return true;
+            }
+        }
+    }
+}

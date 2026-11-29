@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v2.3.1] - 2026-11-29
+
+### Added
+- The ability to attach hatchets.
+
 ## [v2.3.0] - 2026-11-28
 
 All changes in this update were from @KeeviDev Thank you!

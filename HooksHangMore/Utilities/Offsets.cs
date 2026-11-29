@@ -91,6 +91,7 @@ namespace HooksHangMore
             { "anchor_M", new Offsets(new Vector3(0f, 0.2f, -0.13f), new Vector3(270f, 0f, 0f)) },
             { "anchor_A", new Offsets(new Vector3(0f, 0.2f, -0.13f), new Vector3(270f, 0f, 0f)) },
             { "512 anemometer(Clone)", new Offsets(new Vector3(0.002f, 0.25f, -0.12f)) },
+            { "hatchet", new Offsets(new Vector3(0f, -0.28f, -0.22f), new Vector3(270f, 270f, 0f)) },
         };
 
         public static bool AddAttachedOffset(string itemName, Vector3 positionOffset, Vector3 rotationOffset)
