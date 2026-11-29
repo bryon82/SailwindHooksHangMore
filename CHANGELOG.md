@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v2.3.0] - 2026-11-28
+
+All changes in this update were from @KeeviDev Thank you!
+
+### Changed
+- remove per-frame reflection from the ShipItem.Update prefix
+- move the cheap checks in HangDry ahead of GetComponent.
+
 ## [v2.2.3] - 2026-08-17
 
 ### Added
